@@ -7,7 +7,7 @@ import { TiSocialYoutube } from "react-icons/ti";
 const Footer = () => {
     return (
      
-      <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content py-[100px]">
+      <footer className="footer bg-white footer-horizontal footer-center text-base-content py-[100px]">
         
        <div className='flex'>
        <img className="h-9 w-9" src ="https://i.ibb.co.com/Nd3wRPyb/logo.png"></img>

@@ -1,9 +1,10 @@
 import React from 'react';
+import Hero from '../Components/Hero';
 
 const Home = () => {
     return (
         <div>
-            <h1>Hero section</h1>
+            <Hero></Hero>
             <h1>Card container</h1>
         </div>
     );

@@ -2,10 +2,10 @@ import React from 'react';
 import { Link } from 'react-router';
 
 const DoctorCard = ({card}) => {
-    const{name, image,education,experience,registrationNumber}=card || {}
+    const{name, image,education,experience,registrationNumber,id}=card || {}
     return (
         <div>
-            <div className='bg-white rounded-2xl'>
+<div className='bg-white rounded-2xl'>
 <div className='flex justify-center pt-8'>
 <img className=' rounded-2xl  w-[85%] lg:h-[250px] ' src={image}></img>
 </div>
@@ -24,7 +24,7 @@ const DoctorCard = ({card}) => {
 Reg No: {registrationNumber}
 </div>
 <div className='my-2'>
-<Link to='/details'><button className="btn btn-outline btn-info rounded-3xl w-full">View Details</button></Link>
+<Link to={`/details/${id}`}><button className="btn btn-outline btn-info rounded-3xl w-full">View Details</button></Link>
 </div>
 </div>
 </div>

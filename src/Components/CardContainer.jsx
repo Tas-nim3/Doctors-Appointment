@@ -13,7 +13,7 @@ useEffect(()=>{
     }
 },[showAll, cards]);
     return (
-       <div className='py-12 lg:mx-[160px]'>
+       <div className='py-12 lg:mx-[180px]'>
         <div className='text-center'>
         <h1 className=' text-2xl lg:text-4xl font-bold py-4'>
         Our Best Doctors

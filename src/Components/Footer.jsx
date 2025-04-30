@@ -7,9 +7,9 @@ import { TiSocialYoutube } from "react-icons/ti";
 const Footer = () => {
     return (
      
-      <footer className="footer bg-white footer-horizontal footer-center text-base-content py-[100px]">
+      <footer className="footer bg-white footer-horizontal footer-center text-base-content py-[50px]">
         
-       <div className='flex'>
+       <div className='flex mb-[-20px]'>
        <img className="h-9 w-9" src ="https://i.ibb.co.com/Nd3wRPyb/logo.png"></img>
        <Link to='/' className="text-3xl font-bold">DocTalk</Link>
        </div>
@@ -23,7 +23,7 @@ const Footer = () => {
     </div>
     <div className='min-w-8/12 h-[2px] bg-[#0F0F0F20] my-4'></div>
 
-    <div className='flex gap-4'>
+    <div className='flex gap-4 mt-[-30px]'>
   <FaFacebook className="text-blue-600" size={30} />
   <BsTwitterX className="text-white bg-black rounded-4xl p-1 " size={30} />
   <IoLogoLinkedin className="text-blue-800" size={30} />

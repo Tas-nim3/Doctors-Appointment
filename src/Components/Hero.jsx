@@ -3,8 +3,8 @@ import React from 'react';
 const Hero = () => {
     return (
         <div className='bg-gradient-to-b from-base-200 to-white py-20 text-center px-4 mx-8 rounded-3xl'>
-          <h1 className='lg:text-5xl text-xl text-black font-bold'>Dependable Care, Backed by Trusted <br></br>Professionals.</h1>
-          <p className='text-lg my-4 '>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a <br></br> routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
+          <h1 className='lg:text-5xl text-2xl text-black font-bold'>Dependable Care, Backed by Trusted <br></br>Professionals.</h1>
+          <p className='lg:text-lg text-sm my-4 '>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a <br></br> routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 mb-10">
           <label className=" input flex items-center bg-white rounded-3xl px-4 py-3 shadow w-full sm:w-[450px] lg:w-[600px]">
           <svg className="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -19,8 +19,8 @@ const Hero = () => {
           </div>
           
           <div className='flex gap-3 justify-center'>
-            <img className='rounded-2xl h-[350px]' src='https://i.ibb.co.com/G37jXRxG/banner-img-1.png'></img>
-            <img className='rounded-2xl h-[350px]' src='https://i.ibb.co.com/FkZ0dG0r/05d88a27-79aa-41a2-84f5-91e5b5eb36ff.jpg'></img>
+            <img className='rounded-2xl lg:h-[350px] h-[180px] lg:w-fit w-[200px]' src='https://i.ibb.co.com/G37jXRxG/banner-img-1.png'></img>
+            <img className='rounded-2xl lg:h-[350px] h-[180px] lg:w-fit  w-[200px]' src='https://i.ibb.co.com/FkZ0dG0r/05d88a27-79aa-41a2-84f5-91e5b5eb36ff.jpg'></img>
           </div>
         </div>
     );

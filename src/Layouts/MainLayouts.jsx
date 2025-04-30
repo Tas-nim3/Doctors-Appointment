@@ -7,7 +7,9 @@ const MainLayouts = () => {
     return<>
         
         <Navbar></Navbar>
+        <div className='bg-base-200 min-h-[calc(100vh-400px)]'>
         <Outlet></Outlet>
+        </div>
         <Footer></Footer>
         </>
     ;

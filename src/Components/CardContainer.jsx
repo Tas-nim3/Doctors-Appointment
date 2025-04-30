@@ -1,8 +1,17 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import DoctorCard from './DoctorCard';
 
 const CardContainer = ({cards}) => {
-    console.log(cards)
+    const [displayCards, setDisplayCards] = useState([])
+const [showAll,setShowAll] = useState(false)
+useEffect(()=>{
+    if(showAll){
+        setDisplayCards(cards)
+    }
+    else{
+        setDisplayCards(cards.slice(0,6));
+    }
+},[showAll, cards]);
     return (
        <div className='py-12 lg:mx-[160px]'>
         <div className='text-center'>
@@ -15,13 +24,13 @@ const CardContainer = ({cards}) => {
         <div className='py-5 '>
             <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8'>
             {
-                cards.map(card => (
+                displayCards.map(card => (
                     <DoctorCard key={card.id} card={card} />
                 ))
             }
             </div>
             <div className='text-center'>
-            <button className="btn btn-info rounded-3xl text-white bg-[#176AE5] ">View All Doctors</button>
+            <button onClick={()=>setShowAll(prv => !prv)} className="btn btn-info rounded-3xl text-white bg-[#176AE5] ">View All Doctors</button>
             </div>
         </div>
         </div>

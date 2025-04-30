@@ -24,10 +24,18 @@ const Footer = () => {
     <div className='min-w-8/12 h-[2px] bg-[#0F0F0F20] my-4'></div>
 
     <div className='flex gap-4 mt-[-30px]'>
-  <FaFacebook className="text-blue-600" size={30} />
-  <BsTwitterX className="text-white bg-black rounded-4xl p-1 " size={30} />
-  <IoLogoLinkedin className="text-blue-800" size={30} />
-  <TiSocialYoutube className="text-red-600" size={35} />
+  <a href="https://www.facebook.com/tasnim.arafat.796/" target="_blank" rel="noopener noreferrer">
+    <FaFacebook className="text-blue-600" size={30} />
+  </a>
+  <a href="https://twitter.com/your-profile" target="_blank" rel="noopener noreferrer">
+    <BsTwitterX className="text-white bg-black rounded-4xl p-1" size={30} />
+  </a>
+  <a href="https://www.linkedin.com/in/tasnim-arafat-b64a54357/" target="_blank" rel="noopener noreferrer">
+    <IoLogoLinkedin className="text-blue-800" size={30} />
+  </a>
+  <a href="https://www.youtube.com/@tasnimarafat7265" target="_blank" rel="noopener noreferrer">
+    <TiSocialYoutube className="text-red-600" size={35} />
+  </a>
 </div>
     </footer>
     );

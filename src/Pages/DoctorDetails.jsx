@@ -72,7 +72,15 @@ const DoctorDetails = () => {
              <div className="border-[#0F0F0F20] border-1 border-dashed "></div>
             <div className='flex justify-between my-2'>
             <h2 className='text-xl font-semibold'>Availability</h2>
-            <button className="btn btn-soft btn-success rounded-3xl border-green-200 text-green-500">Doctor Available Today</button>
+            {availability?.includes(new Date().toLocaleString('en-US', { weekday: 'long' })) ? (
+  <button className="btn btn-soft btn-success rounded-3xl border-green-200 text-green-500">
+    Doctor Available Today
+  </button>
+   ) : (
+  <button className="btn btn-soft btn-error rounded-3xl border-red-200 text-red-500">
+    Not Available Today
+  </button>
+   )}
             </div>
              <div className="border-[#0F0F0F10] border-1  "></div>
              <div className='p-2 text-sm w-fit rounded-3xl my-3 px-12 bg-[#FFA00010] text-[#FFA000] flex gap-1'><BsExclamationCircle size={15} className='mt-1' />Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</div>

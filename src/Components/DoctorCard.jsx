@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router';
 
-const DoctorCard = ({card}) => {
+const DoctorCard = ({card }) => {
     const{name, image,education,experience,registrationNumber,id}=card || {}
     return (
         <div>

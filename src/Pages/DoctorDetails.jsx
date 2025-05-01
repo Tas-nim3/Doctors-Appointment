@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link, useLoaderData, useParams } from 'react-router';
 import { BsExclamationCircle } from "react-icons/bs";
+import { addAppointment } from '../utils';
 
 const DoctorDetails = () => {
     const data = useLoaderData();
@@ -17,6 +18,12 @@ const DoctorDetails = () => {
         fee,
         availability,
     } = singleCard || {};
+
+    const handleAppointment = (card) => {
+        addAppointment(card)
+        alert('Appointment Booked!');
+    }
+    
 
     return (
         <div className='py-4'>
@@ -70,7 +77,7 @@ const DoctorDetails = () => {
              <div className="border-[#0F0F0F10] border-1  "></div>
              <div className='p-2 text-sm w-fit rounded-3xl my-3 px-12 bg-[#FFA00010] text-[#FFA000] flex gap-1'><BsExclamationCircle size={15} className='mt-1' />Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</div>
             <div>
-            <Link to={'/bookings'} className="btn btn-outline btn-info rounded-3xl w-full my-3 bg-[#176AE5] text-white">Book Appointment Now</Link>
+            <Link to={'/bookings'} onClick={() => handleAppointment(singleCard)} className="btn btn-outline btn-info rounded-3xl w-full my-3 bg-[#176AE5] text-white">Book Appointment Now</Link>
             </div>
             </div>
         </div>

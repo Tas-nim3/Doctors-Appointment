@@ -4,7 +4,7 @@ const Hero = ({handleSearch}) => {
   const [searchText, setSearchText]= useState('')
   
     return (
-        <div className='bg-gradient-to-b from-base-200 to-white py-20 text-center px-4 mx-8 rounded-3xl'>
+        <div className='bg-gradient-to-b from-base-200 to-white py-20 text-center px-4 mx-8 rounded-3xl border-white border-2 shadow '>
           <h1 className='lg:text-5xl text-2xl text-black font-bold'>Dependable Care, Backed by Trusted <br></br>Professionals.</h1>
           <p className='lg:text-lg text-sm my-4 text-gray-600'>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a <br></br> routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
           <form onSubmit ={(e)=>{

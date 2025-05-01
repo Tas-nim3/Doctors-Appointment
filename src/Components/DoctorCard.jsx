@@ -21,7 +21,7 @@ const DoctorCard = ({card }) => {
 </div>
 <div className="border-[#0F0F0F20] border-1 border-dashed "></div>
 <div className='text-lg text-[#0F0F0F80] '>
-Reg No: {registrationNumber}
+Ⓡ Reg No: {registrationNumber}
 </div>
 <div className='my-2'>
 <Link to={`/details/${id}`}><button className="btn btn-outline btn-info rounded-3xl w-full">View Details</button></Link>

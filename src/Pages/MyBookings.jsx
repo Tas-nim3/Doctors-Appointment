@@ -1,7 +1,21 @@
 import React, { useEffect, useState } from 'react';
 import { getAppointment, removeAppointment } from '../utils';
 import { Link } from 'react-router';
-
+import {
+    BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, Cell
+  } from 'recharts';
+  const getPath = (x, y, width, height) => (
+    `M${x},${y + height}
+     C${x + width / 3},${y + height} ${x + width / 2},${y + height / 3} ${x + width / 2}, ${y}
+     C${x + width / 2},${y + height / 3} ${x + 2 * width / 3},${y + height} ${x + width}, ${y + height}
+     Z`
+  );
+  const TriangleBar = (props) => {
+    const { fill, x, y, width, height } = props;
+    return <path d={getPath(x, y, width, height)} stroke="none" fill={fill} />;
+  };
+  
+  const COLORS = ['#176AE5', '#FF8C42', '#00B894', '#E17055', '#6C5CE7', '#00CEC9'];
 const MyBookings = () => {
     const [displayCards, setDisplayCards] = useState([])
     useEffect(()=>{    
@@ -13,6 +27,12 @@ const handleCancel = (id) => {
     const updated = displayCards.filter(card => card.id !== id);
     setDisplayCards(updated);
   };
+  
+  const chartData = displayCards.map((card, index) => ({
+    name: card.name,
+    fee: parseFloat(card.fee) || 0,
+    fill: COLORS[index % COLORS.length]  
+  }));
 
     return (
        
@@ -29,11 +49,29 @@ const handleCancel = (id) => {
 ) : (
   <div className="space-y-6">
     <div>
-        Recharts
-     Visualize appointment fees using Recharts (as per Figma)
-    Canceling appointments should update the chart
-    If no appointments exist, do not show chart
-
+    {chartData.length > 0 && (
+              <div className="bg-white rounded-xl p-4 shadow-md">
+              
+                <ResponsiveContainer width="100%" height={500}>
+                  <BarChart data={chartData}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis dataKey="name" />
+                    <YAxis domain={[0, 1800]}
+                     ticks={[0, 200, 400, 600, 800, 1000, 1200, 1400, 1600, 1800]}  />
+                    
+                    <Bar
+                      dataKey="fee"
+                      shape={<TriangleBar />}
+                     
+                    >
+                      {chartData.map((entry, index) => (
+                        <Cell key={`cell-${index}`} fill={entry.fill} />
+                      ))}
+                    </Bar>
+                  </BarChart>
+                </ResponsiveContainer>
+              </div>
+            )}
          </div>
      <div className='text-center py-5'>
             <h1 className='text-3xl mb-4 font-bold'>  My Today Appointments </h1>

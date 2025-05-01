@@ -9,7 +9,7 @@
     "registrationNumber": "BMDC-123456",
     "designation": "Consultant",
     "workplace": "Apollo Hospitals, Dhaka",
-    "fee": "800 BDT",
+    "fee": "1200 BDT",
     "availability": ["Sunday", "Tuesday", "Thursday"],
     "detailsSlogan": "Caring Hands, Healing Hearts"
   },
@@ -51,7 +51,7 @@
     "registrationNumber": "BMDC-445566",
     "designation": "Consultant",
     "workplace": "Ibn Sina Medical College Hospital, Dhaka",
-    "fee": "900 BDT",
+    "fee": "1500 BDT",
     "availability": ["Monday", "Wednesday", "Friday"],
     "detailsSlogan": "Strong Bones, Better Life"
   },
@@ -163,7 +163,7 @@
     "registrationNumber": "BMDC-778800",
     "designation": "Associate Professor",
     "workplace": "Bangabandhu Sheikh Mujib Medical University (BSMMU), Dhaka",
-    "fee": "950 BDT",
+    "fee": "1250 BDT",
     "availability": ["Tuesday", "Thursday", "Saturday"],
     "detailsSlogan": "Your Gut, Our Concern"
   }

@@ -49,7 +49,7 @@ const DoctorDetails = () => {
                    <hr className="border-t border-dashed border-gray-300 w-full my-4" />
                    </div>
 
-                    <p className='text-sm text-gray-500'>Reg No: {registrationNumber}</p>
+                    <p className='text-sm text-gray-500'>Ⓡ  Reg No: {registrationNumber}</p>
 
                     <div className="my-4 border-t border-dashed border-gray-300"></div>
 

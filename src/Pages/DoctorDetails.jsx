@@ -21,7 +21,7 @@ const DoctorDetails = () => {
 
     const handleAppointment = (card) => {
         addAppointment(card)
-        alert('Appointment Booked!');
+      
     }
     
 

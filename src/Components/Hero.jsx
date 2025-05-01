@@ -6,7 +6,7 @@ const Hero = ({handleSearch}) => {
     return (
         <div className='bg-gradient-to-b from-base-200 to-white py-20 text-center px-4 mx-8 rounded-3xl'>
           <h1 className='lg:text-5xl text-2xl text-black font-bold'>Dependable Care, Backed by Trusted <br></br>Professionals.</h1>
-          <p className='lg:text-lg text-sm my-4 '>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a <br></br> routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
+          <p className='lg:text-lg text-sm my-4 text-gray-600'>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a <br></br> routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
           <form onSubmit ={(e)=>{
           handleSearch(e,searchText)
           setSearchText('')
@@ -26,7 +26,7 @@ const Hero = ({handleSearch}) => {
         onChange={e => setSearchText(e.target.value)}
         type="search" required placeholder="Search any doctor..." />
           </label>
-          <button type='submit' className="btn  rounded-3xl text-xl text-white bg-[#176AE5]">Search Now</button>
+          <button type='submit' className="btn  rounded-3xl text-lg hover:bg-blue-800 text-white bg-[#176AE5]">Search Now</button>
           </form>
        
           

@@ -30,7 +30,7 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end ">
-    <a className="btn  rounded-3xl text-xl text-white bg-[#176AE5]">Emergency</a>
+    <a className="btn text-lg hover:bg-blue-800 rounded-3xl  text-white bg-[#176AE5]">Emergency</a>
   </div>
 </div>
     );

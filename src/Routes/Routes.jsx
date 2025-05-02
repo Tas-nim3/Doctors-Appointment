@@ -34,10 +34,15 @@ const router = createBrowserRouter([
         {
             path:'/blogs',
             Component: Blogs,
+            
         },
         {
             path:'/contacts',
             Component: ContactUs,
+        },
+        {
+          path: '*',
+          element: <ErrorPage />,
         },
       ],
     },

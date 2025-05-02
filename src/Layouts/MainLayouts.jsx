@@ -1,10 +1,13 @@
 import React, { Suspense } from 'react';
-import { Outlet } from 'react-router';
+import { Outlet, useLocation } from 'react-router-dom'; 
 import Navbar from '../Components/Navbar';
 import Footer from '../Components/Footer';
 import Loading from '../Components/Loading';
 
 const MainLayouts = () => {
+    const location = useLocation(); 
+    const isErrorPage = location.pathname === '/error' || location.pathname === '/404'; 
+
     return (
         <>
             <Navbar />
@@ -13,7 +16,9 @@ const MainLayouts = () => {
                     <Outlet />
                 </Suspense>
             </div>
-            <Footer />
+            
+          
+            {!isErrorPage && <Footer />}
         </>
     );
 };

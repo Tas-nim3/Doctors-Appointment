@@ -40,6 +40,7 @@ const Blogs = () => {
                             <p className='text-blue-400'>Answer:</p>
                             <p className="text-gray-600">{blog.content}</p>
                             <div className="my-4 border-t border-dashed border-gray-300"></div>
+                            <p>📅 Added at:{blog.date}</p>
                         </div>
                     ))}
                 </div>

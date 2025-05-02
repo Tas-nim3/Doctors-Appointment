@@ -5,6 +5,7 @@ import { addAppointment } from '../utils';
 import ErrorPage from './ErrorPage';
 import Navbar from '../Components/Navbar';
 import Footer from '../Components/Footer';
+import Invalid from './Invalid';
 
 const DoctorDetails = () => {
     const data = useLoaderData();
@@ -13,14 +14,14 @@ const DoctorDetails = () => {
 
      if (!/^\d+$/.test(id)) {
      
-        return <ErrorPage></ErrorPage>;
+        return <Invalid></Invalid>
     }
 
    const singleCard = data.find(card => card.id === parseInt(id));
 
     if (!singleCard) {
 
-    return <ErrorPage></ErrorPage>;
+    return <Invalid></Invalid>
   }
 
     
@@ -44,7 +45,7 @@ const DoctorDetails = () => {
     return (
 
         <>
-        <Navbar></Navbar>
+       
         <div className='py-4 bg-base-200'>
           
           <div className='bg-white rounded-2xl mx-6 lg:mx-[180px] my-10 text-center py-10 px-5'>
@@ -109,7 +110,7 @@ const DoctorDetails = () => {
           </div>
       </div>
 
-        <Footer></Footer>
+        
         </>
     );
 };

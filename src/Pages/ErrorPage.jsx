@@ -1,19 +1,19 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link} from 'react-router-dom';
 import Navbar from '../Components/Navbar';
 
 
 const ErrorPage = () => {
-    const location = useLocation();
+  
     return (
         <div>
             <Navbar></Navbar>
-        <div className='bg-white rounded-2xl py-12 mt-[100px] text-center shadow-2xl  max-w-10/12 mx-auto'>
-           <h1 className='text-2xl lg:text-4xl font-bold'>No Doctor Found!!</h1>
-           <p className='text-gray-500'>No doctor Found with this registration No-</p>
-           <p>⊕ BD-{location.pathname.slice(1)}</p>
-           <Link to={'/'} className="btn btn-active btn-info bg-[#176AE5] text-white mt-8 hover:bg-blue-800">View All Doctors</Link>
-        </div>
+            <div className='text-center bg-base-300 py-[160px] '>
+           <img className='rounded-2xl  mx-auto' src="https://i.ibb.co.com/jkndbsZw/istockphoto-1404059706-612x612.jpg"></img>
+            <h1 className='text-4xl font-extrabold text-pink-400'>404-Page Not Found</h1>
+            <p className='my-2'>Oops!The page you're looking for doesn't exist.</p>
+            <Link to={'/'} className="btn btn-active btn-info hover:bg-blue-800 bg-[#176AE5] text-white mt-6">Go Back Home</Link>
+           </div>
         </div>
     );
 };

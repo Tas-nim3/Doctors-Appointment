@@ -58,7 +58,7 @@ const handleCancel = (id) => {
                     <XAxis dataKey="name" />
                     <YAxis domain={[0, 1800]}
                      ticks={[0, 200, 400, 600, 800, 1000, 1200, 1400, 1600, 1800]}  />
-                    
+                    <Tooltip />
                     <Bar
                       dataKey="fee"
                       shape={<TriangleBar />}

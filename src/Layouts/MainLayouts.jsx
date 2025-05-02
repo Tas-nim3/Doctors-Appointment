@@ -11,7 +11,7 @@ const MainLayouts = () => {
     return (
         <>
             <Navbar />
-            <div className="bg-base-200 min-h-[calc(100vh-400px)]">
+            <div className="bg-base-300 min-h-[calc(100vh-400px)]">
                 <Suspense fallback={<Loading />}>
                     <Outlet />
                 </Suspense>

@@ -43,6 +43,15 @@ const router = createBrowserRouter([
         ),
       },
       {
+        path: '/details/:id',
+        Component: () => (
+          <Suspense fallback={<Loading />}>
+            <DoctorDetails />
+          </Suspense>
+        ),
+        loader: () => fetch('../doctors.json'),
+      },
+      {
         path: '/blogs',
         Component: () => (
           <Suspense fallback={<Loading />}>
@@ -50,25 +59,18 @@ const router = createBrowserRouter([
           </Suspense>
         ),
       },
-      {
-        path: '/contacts',
-        Component: () => (
-          <Suspense fallback={<Loading />}>
-            <ContactUs />
-          </Suspense>
-        ),
-      },
+      
     ],
   },
   {
-    path: '/details/:id',
+    path: '/contacts',
     Component: () => (
       <Suspense fallback={<Loading />}>
-        <DoctorDetails />
+        <ContactUs />
       </Suspense>
     ),
-    loader: () => fetch('../doctors.json'),
   },
+  
   {
     path: '*',
     element: (

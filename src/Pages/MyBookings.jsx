@@ -37,7 +37,7 @@ const handleCancel = (id) => {
     return (
        
 <div>   
-        <div className='py-5 px-4 lg:mx-[160px] mx-[60px]'>
+        <div className='py-5 px-4 lg:mx-[160px] mx-6'>
             
 {displayCards.length === 0 ? (
     

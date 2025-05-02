@@ -14,7 +14,7 @@ const Footer = () => {
        <Link to='/' className="text-3xl font-bold">DocTalk</Link>
        </div>
     <div className="text-center">
-    <ul className="text-[#0F0F0F80] text-lg font-medium menu menu-horizontal px-1">
+    <ul className="text-[#0F0F0F80] lg:text-lg font-medium menu menu-horizontal px-1">
       <li><NavLink className={({isActive}) => (isActive?'border-black  border-b-2 text-black': '')} to='/'>Home</NavLink></li>
       <li><NavLink className={({isActive}) => (isActive?'border-black  border-b-2 text-black': '')} to='/bookings'>My-Bookings</NavLink></li>
       <li><NavLink className={({isActive}) => (isActive?'border-black  border-b-2 text-black': '')} to='/blogs'>Blogs</NavLink></li>

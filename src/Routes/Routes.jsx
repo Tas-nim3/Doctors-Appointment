@@ -33,15 +33,7 @@ const router = createBrowserRouter([
         ),
         loader: () => fetch('../doctors.json'),
       },
-      {
-        path: '/details/:id',
-        Component: () => (
-          <Suspense fallback={<Loading />}>
-            <DoctorDetails />
-          </Suspense>
-        ),
-        loader: () => fetch('../doctors.json'),
-      },
+      
       {
         path: '/bookings',
         Component: () => (
@@ -67,6 +59,15 @@ const router = createBrowserRouter([
         ),
       },
     ],
+  },
+  {
+    path: '/details/:id',
+    Component: () => (
+      <Suspense fallback={<Loading />}>
+        <DoctorDetails />
+      </Suspense>
+    ),
+    loader: () => fetch('../doctors.json'),
   },
   {
     path: '*',

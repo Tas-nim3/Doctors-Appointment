@@ -16,8 +16,6 @@ const MainLayouts = () => {
                     <Outlet />
                 </Suspense>
             </div>
-            
-          
             {!isErrorPage && <Footer />}
         </>
     );

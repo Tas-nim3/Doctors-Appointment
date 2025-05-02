@@ -6,7 +6,7 @@ const Blogs = () => {
     const [loading, setLoading] = useState(true);  
 
     useEffect(() => {
-        fetch('/blogs.json')
+        fetch('/qus.json')
             .then(res => res.json())
             .then(data => {
                 setBlogs(data);

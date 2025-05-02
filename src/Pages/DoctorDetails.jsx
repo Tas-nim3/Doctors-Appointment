@@ -6,8 +6,18 @@ import { addAppointment } from '../utils';
 const DoctorDetails = () => {
     const data = useLoaderData();
     const { id } = useParams();
-    const singleCard = data.find(card => card.id === parseInt(id));
 
+     if (!/^\d+$/.test(id)) {
+      return <ErrorPage />;
+        }
+
+const singleCard = data.find(card => card.id === parseInt(id));
+
+if (!singleCard) {
+    return <ErrorPage />;
+}
+
+    
     const {
         image,
         name,
